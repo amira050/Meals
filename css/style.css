@@ -1,0 +1,129 @@
+/* global */
+:root {
+  --color-orange: #fd4227;
+  --color-gray: #616a78;
+}
+
+body {
+  background-color: #fefbea;
+}
+.fs-sm {
+  font-size: 0.875rem;
+}
+.fs-xs {
+  font-size: 0.75rem;
+}
+.bg-orange {
+  background-color: #fd4227;
+}
+
+.color-orange {
+  color: #fd4227;
+}
+section .overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: oklch(75% 0.15 35/0.3) transparent;
+}
+
+/* header */
+nav .icon-box {
+  width: 3rem;
+  height: 3rem;
+}
+.nav-link {
+  color: var(--color-gray);
+}
+#pills-tab .nav-link:focus,
+#pills-tab .nav-link:hover,
+#pills-tab .nav-link.active,
+.nav-link:hover {
+  color: var(--color-orange);
+}
+
+.meal-image {
+  height: 100%;
+}
+
+.tab-content {
+  height: 21.875rem;
+}
+
+/* absolute div on image */
+.top {
+  top: 5%;
+  left: 5%;
+}
+.bottom {
+  bottom: 5%;
+}
+.title-box button.icon-box {
+  width: 3rem;
+  height: 3rem;
+  background-color: #ffedd4;
+  transition: all 0.3s;
+}
+
+#meal-desc {
+  font-size: 1.25rem;
+}
+.title-box button.icon-box:hover {
+  background-color: #ffedd4a1;
+}
+
+/* pill list */
+#pills-tab .nav-link {
+  position: relative;
+  transition: all 0.3s;
+}
+
+#pills-tab .nav-link:focus::after,
+#pills-tab .nav-link.active::after {
+  content: "";
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  height: 2px;
+  background-color: var(--color-orange);
+}
+#pills-ingredients {
+  background-color: #fff9ec;
+}
+.tab-content {
+  height: 21.875rem;
+}
+#ingredients-list .list-num {
+  height: 1.5rem;
+  width: 1.5rem;
+}
+#instructions-list .list-num {
+  height: 3rem;
+  width: 3rem;
+}
+#nutrition-list .icon-box {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+/* button */
+#try-another-btn {
+  background: linear-gradient(to right, #f97316, #dc2626);
+  transition: 0.3s all;
+}
+
+#try-another-btn:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+}
+
+/* media */
+@media (max-width: 768px) {
+  .meal-image {
+    height: 400px;
+  }
+}
+@media (min-width: 1024px) {
+  .h-lg-750 {
+    height: 750px;
+  }
+}
